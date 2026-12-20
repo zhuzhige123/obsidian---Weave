@@ -8,11 +8,11 @@
 
 > **核心学习闭环免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
 
+<img width="2048" height="1152" alt="Obsidian插件Weave封面设计方案 (5)" src="https://github.com/user-attachments/assets/5efeb2f5-df43-4a01-a7a3-9d249e863414" />
+
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/eeb6f921-70fb-4abf-b112-d358a380ceb0" />
 
 
-![weave-series-banner-trinity](https://github.com/user-attachments/assets/8f748341-bb83-4cf9-b020-d8cd18a2aa92)
-
-![deck-study-sidebar](https://github.com/user-attachments/assets/767fd9be-6a9f-454b-8109-55a0b8c1adec)
 
 > 左侧为侧边栏中的牌组学习界面（牌组列表）：移入侧边栏后自适应宽度，牌组可自定义背景图。侧边栏与内容区文档联动——可按当前活动 Markdown 筛选相关卡片，并基于当前文档批量制卡、生成测验或发起 AI 对话。内容区为记忆学习界面，图中为选择题。
 >

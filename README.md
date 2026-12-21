@@ -8,9 +8,9 @@
 
 > **核心学习闭环免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
 
-<img width="2048" height="1152" alt="Obsidian插件Weave封面设计方案 (5)" src="https://github.com/user-attachments/assets/5efeb2f5-df43-4a01-a7a3-9d249e863414" />
+![Obsidian插件Weave封面设计方案 (5)](https://github.com/user-attachments/assets/5efeb2f5-df43-4a01-a7a3-9d249e863414)
 
-<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/eeb6f921-70fb-4abf-b112-d358a380ceb0" />
+![image](https://github.com/user-attachments/assets/eeb6f921-70fb-4abf-b112-d358a380ceb0)
 
 
 

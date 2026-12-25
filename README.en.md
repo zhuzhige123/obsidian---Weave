@@ -8,7 +8,7 @@
 <a href="https://github.com/zhuzhige123/obsidian---Weave/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/zhuzhige123/obsidian---Weave"></a>
 </p>
 
-> **The core learning loop is free. A few advanced features require Premium to support ongoing development; the plugin has gone through 100+ releases and is ready for long-term use. Thanks for your support!**
+> **QQ group**: 967974195 · **Tutorial videos**: [Bilibili](https://space.bilibili.com/33138636) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **Docs**: [Tutorials](https://obsidian-weave.xyz/#tutorials) · **Email**: tutaoyuan8@outlook.com
 
 **Languages:** [English](README.md#english-documentation) · [简体中文](README.md#中文文档)
 

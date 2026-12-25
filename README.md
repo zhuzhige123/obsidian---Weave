@@ -6,7 +6,7 @@
 
 **文档语言：** [简体中文](#中文文档) · [English](#english-documentation) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-> **核心学习闭环免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
+> **QQ 群**：967974195 · **教程视频**：[哔哩哔哩](https://space.bilibili.com/33138636) · [小红书](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **教程文档**：[官网教程](https://obsidian-weave.xyz/#tutorials) · **开发者邮箱**：tutaoyuan8@outlook.com
 
 
 
@@ -283,7 +283,7 @@ npm run build
 
 ![Weave Plugin Series — Review / Reader / Incremental Reading](./assets/readme/en-05-series-trinity.png)
 
-> **The core learning loop is free. A few advanced features require Premium to support ongoing development; the plugin has gone through 100+ releases and is ready for long-term use. Thanks for your support!**
+> **QQ group**: 967974195 · **Tutorial videos**: [Bilibili](https://space.bilibili.com/33138636) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/5c9ad1ae000000001102ca65) · **Docs**: [Tutorials](https://obsidian-weave.xyz/#tutorials) · **Email**: tutaoyuan8@outlook.com
 
 ### Overview
 

@@ -8,11 +8,11 @@
 
 > **核心学习闭环免费可用。少数进阶能力需付费解锁以支持持续开发；插件已迭代百余版，可放心长期使用！谢谢支持！**
 
+
+
 ![Obsidian插件Weave封面设计方案 (5)](https://github.com/user-attachments/assets/5efeb2f5-df43-4a01-a7a3-9d249e863414)
 
 ![image](https://github.com/user-attachments/assets/eeb6f921-70fb-4abf-b112-d358a380ceb0)
-
-
 
 > 左侧为侧边栏中的牌组学习界面（牌组列表）：移入侧边栏后自适应宽度，牌组可自定义背景图。侧边栏与内容区文档联动——可按当前活动 Markdown 筛选相关卡片，并基于当前文档批量制卡、生成测验或发起 AI 对话。内容区为记忆学习界面，图中为选择题。
 >
@@ -48,6 +48,8 @@
 >
 > Card management: table, grid (fixed size & masonry), Kanban, and timeline. In the sidebar it can follow the active document; timeline can show creation time. Edit anytime.
 
+![Weave 插件系列 — Review / Reader / Incremental Reading](./assets/readme/05-series-trinity.png)
+
 ---
 
 ## 中文文档
@@ -60,7 +62,7 @@
 | **记忆牌组（**`.wdeck`**）** | 卡片容器；支持正式牌组与引用式归属             |
 | **溯源**                 | 复习时需要语境即可跳回原文位置               |
 
-它是 **Obsidian Weave 插件系列**中的记忆插件（系列有且仅有三款：Weave Review、Weave EPUB Reader、Weave Incremental Reading）。可单独用于 Markdown 制卡与 FSRS 复习；需要库内读书或增量阅读队列时再组合其它成员。
+它是 **Obsidian Weave 插件系列**中的记忆插件（系列有且仅有三款：Weave Review、Weave Reader、Weave Incremental Reading）。可单独用于 Markdown 制卡与 FSRS 复习；需要库内读书或增量阅读队列时再组合其它成员。
 
 最低 Obsidian 版本：**1.7.0**。桌面端与移动端均可用。
 
@@ -109,13 +111,14 @@
 | **管理视图** | 网格视图、瀑布流布局、看板视图、时间线视图（完整筛选、分组、排序） | 🔒 | ✅ |
 | | Markdown 牌组视图（`weave-decks` 代码块嵌入） | 🔒 | ✅ |
 | | 当前文档筛选（侧边栏随活动笔记实时筛选） | 🔒 | ✅ |
-| | 关联卡片（同源 / 同笔记 / 关联网络） | 🔒 | ✅ |
+| | 关联卡片（`@_` 引用 / 父子家族邻域） | 🔒 | ✅ |
 | **AI 与导入** | AI 对话（制卡分析、引用笔记/技能、预览导入；自备 API；限时可试用） | 🔒 | ✅ |
 | | 解析预览导入 | ✅ | ✅ |
 | | 卡片解析配置（分隔符号与正则模板，供解析预览使用） | ✅ | ✅ |
 | | CSV 导入 | ✅ | ✅ |
 | | APKG 导入 / 导出（离线迁移，非实时同步） | ✅ | ✅ |
 | | 数据备份与恢复（Vault 备份槽、整库导出） | ✅ | ✅ |
+| **阅读器 AI** | 阅读器 AI 快捷指令（Weave Reader 选区菜单一键打开 AI：章节出题、选区解析 / 对照翻译、自定义；需阅读器） | 🔒 | ✅ |
 | **公开 API** | `getOfficialAPI()`（WeaveDomainAPI，供第三方 Obsidian 插件集成） | ✅ | ✅ |
 | | 记忆卡片：新建 `createCard`、批量导入 `importCards`、更新 / 删除、列出 / 查询 | ✅ | ✅ |
 | | 记忆牌组：新建 `createDeck`、查找 / 列出 / 更新 / 删除 | ✅ | ✅ |
@@ -140,7 +143,7 @@ FSRS6 间隔复习、牌组学习、问答 / 挖空 / 填空 / 选择，以及�
 
 #### 制卡与溯源
 
-从活动文档制卡并带溯源；学习时可查看原文。多来源溯源覆盖 Markdown 块引用、Canvas 节点与 EPUB CFI（需 Weave EPUB Reader）。
+从活动文档制卡并带溯源；学习时可查看原文。多来源溯源覆盖 Markdown 块引用、Canvas 节点与 EPUB CFI（需 Weave Reader）。
 
 详见：[创建卡片](https://obsidian-weave.xyz/tutorials.html#create-card)。
 
@@ -152,7 +155,7 @@ FSRS6 间隔复习、牌组学习、问答 / 挖空 / 填空 / 选择，以及�
 
 #### 导入、AI 与公开 API
 
-解析预览、CSV、APKG 与备份恢复覆盖日常互通。AI 对话使用你自备的 API（高级支持）。第三方插件请通过 `getOfficialAPI()` 写入——**不要**手改 `.wdeck` / `.qbank`。
+解析预览、CSV、APKG 与备份恢复覆盖日常互通。AI 对话使用你自备的 API（高级支持）。配合 **Weave Reader** 时，可用**阅读器 AI 快捷指令**从选区菜单直接打开 AI（章节出题、选区解析 / 对照翻译、自定义指令）。第三方插件请通过 `getOfficialAPI()` 写入——**不要**手改 `.wdeck` / `.qbank`。
 
 常用 API：`createCard` / `importCards`，`createDeck` 及查询维护，`moveCards`，`updateCardContent`，考试题组相关接口，以及 `getInfo()` 能力探测。
 
@@ -210,13 +213,13 @@ FSRS6 间隔复习、牌组学习、问答 / 挖空 / 填空 / 选择，以及�
 | 插件 | 职责 |
 |------|------|
 | **Weave Review**（本插件） | 记忆牌组、制卡、FSRS 复习、考试 |
-| **Weave EPUB Reader** | 库内多格式阅读、摘录、书籍锚点 |
+| **Weave Reader** | 库内多格式阅读、摘录、书籍锚点 |
 | **Weave Incremental Reading** | 阅读点、专题、日历调度、续读 |
 
 | 需要… | 安装 |
 |-------|------|
 | 仅制卡与间隔复习 | 本插件 |
-| 书中摘录与锚点回跳 | 本插件 + [Weave EPUB Reader](https://github.com/zhuzhige123/obsidian-weave-reader) |
+| 书中摘录与锚点回跳 | 本插件 + [Weave Reader](https://github.com/zhuzhige123/obsidian-weave-reader) |
 | 阅读队列 / 日历 | [Weave Incremental Reading](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading) |
 | 完整闭环 | 三款都装 |
 | PDF / 绘图 / 媒体接入同一闭环 | PDF++、Excalidraw、Media Extended、Mind Map 等社区插件 |
@@ -278,6 +281,8 @@ npm run build
 
 ## English Documentation
 
+![Weave Plugin Series — Review / Reader / Incremental Reading](./assets/readme/en-05-series-trinity.png)
+
 > **The core learning loop is free. A few advanced features require Premium to support ongoing development; the plugin has gone through 100+ releases and is ready for long-term use. Thanks for your support!**
 
 ### Overview
@@ -290,7 +295,7 @@ npm run build
 | **Memory deck (**`.wdeck`**)** | Container for cards; formal and reference-based membership              |
 | **Trace**                      | Jump back from a card to the exact source passage when you need context |
 
-It is the memory plugin in the **Obsidian Weave series** (exactly three: Weave Review, Weave EPUB Reader, Weave Incremental Reading). Use it alone for Markdown cards and FSRS review; add the other two when you need in-vault reading or incremental reading queues.
+It is the memory plugin in the **Obsidian Weave series** (exactly three: Weave Review, Weave Reader, Weave Incremental Reading). Use it alone for Markdown cards and FSRS review; add the other two when you need in-vault reading or incremental reading queues.
 
 Minimum Obsidian version: **1.7.0**. Desktop and mobile are supported.
 
@@ -339,13 +344,14 @@ The core learning loop is **free**. Premium unlocks advanced analytics, manageme
 | **Management views** | Grid, masonry, Kanban, and Timeline views (full filter, group, sort) | 🔒 | ✅ |
 | | Markdown deck views (`weave-decks` code block embeds) | 🔒 | ✅ |
 | | Active-document filter (sidebar updates with the active note) | 🔒 | ✅ |
-| | Related cards (same source / same note / relation network) | 🔒 | ✅ |
+| | Related cards (`@_` references / parent-child family neighborhood) | 🔒 | ✅ |
 | **AI & import** | AI dialogue / card creation (bring your own API; limited-time trial may apply) | 🔒 | ✅ |
 | | Parse-preview import | ✅ | ✅ |
 | | Card parsing configuration (separators and regex templates for parse preview) | ✅ | ✅ |
 | | CSV import | ✅ | ✅ |
 | | APKG import / export (offline migration, not live sync) | ✅ | ✅ |
 | | Backup and restore (vault backup slots and full-library export) | ✅ | ✅ |
+| **Reader AI** | Reader AI shortcuts (one-tap from Weave Reader selection menu: chapter quiz, selection explain / translate, custom prompts; requires the reader) | 🔒 | ✅ |
 | **Public API** | `getOfficialAPI()` (WeaveDomainAPI for third-party Obsidian plugins) | ✅ | ✅ |
 | | Memory cards: `createCard`, bulk `importCards`, update / delete, list / query | ✅ | ✅ |
 | | Memory decks: `createDeck`, find / list / update / delete | ✅ | ✅ |
@@ -370,7 +376,7 @@ See: [Card types](https://obsidian-weave.xyz/tutorials.html#card-types) · [Stud
 
 #### Creation and trace
 
-Create cards from the active document with source links; view source while studying. Multi-source tracing covers Markdown block refs, Canvas nodes, and EPUB CFI (with Weave EPUB Reader).
+Create cards from the active document with source links; view source while studying. Multi-source tracing covers Markdown block refs, Canvas nodes, and EPUB CFI (with Weave Reader).
 
 See: [Create card](https://obsidian-weave.xyz/tutorials.html#create-card).
 
@@ -382,7 +388,7 @@ See: [Deck study UI](https://obsidian-weave.xyz/tutorials.html#deck-study-ui) ·
 
 #### Import, AI, and public API
 
-Parse-preview, CSV, APKG, and backup/restore cover daily interchange. AI dialogue uses your API (Premium). Third-party plugins should use `getOfficialAPI()`—do not edit `.wdeck` / `.qbank` by hand.
+Parse-preview, CSV, APKG, and backup/restore cover daily interchange. AI dialogue uses your API (Premium). With **Weave Reader**, **Reader AI shortcuts** open AI from the selection menu (chapter quiz, selection explain / translate, custom prompts). Third-party plugins should use `getOfficialAPI()`—do not edit `.wdeck` / `.qbank` by hand.
 
 Common API capabilities: `createCard` / `importCards`, `createDeck` / list / update / delete, `moveCards`, `updateCardContent`, exam-bank helpers, and `getInfo()` for capability probing.
 
@@ -440,13 +446,13 @@ Exactly three Weave plugins, composing **read → capture → schedule → revie
 | Plugin | Responsibility |
 |--------|----------------|
 | **Weave Review** (this plugin) | Memory decks, card-making, FSRS review, exams |
-| **Weave EPUB Reader** | In-vault multi-format reading, excerpts, book anchors |
+| **Weave Reader** | In-vault multi-format reading, excerpts, book anchors |
 | **Weave Incremental Reading** | Reading points, topics, calendar scheduling, resume |
 
 | Need… | Install |
 |-------|---------|
 | Cards and spaced review only | This plugin |
-| Book excerpts with anchors | This plugin + [Weave EPUB Reader](https://github.com/zhuzhige123/obsidian-weave-reader) |
+| Book excerpts with anchors | This plugin + [Weave Reader](https://github.com/zhuzhige123/obsidian-weave-reader) |
 | Reading queue / calendar | [Weave Incremental Reading](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading) |
 | Full loop | All three |
 | PDF / drawings / media into the same loop | Community tools such as PDF++, Excalidraw, Media Extended, Mind Map, etc. |
